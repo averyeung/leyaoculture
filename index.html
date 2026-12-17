@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>乐曜（深圳）文化有限公司 | LEYAO CULTURE</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            emeraldBrand: {
+              50: '#ECFDF5',
+              100: '#D1FAE5',
+              500: '#10B981',
+              600: '#0F9D58',
+              700: '#047857',
+              900: '#064E3B',
+            },
+            amberBrand: {
+              400: '#FBBF24',
+              500: '#F5A623',
+              600: '#D97706',
+            },
+            charcoal: '#1F242B',
+          },
+          fontFamily: {
+            sans: ['"PingFang SC"', '"Microsoft YaHei"', 'Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    .hero-overlay {
+      background: linear-gradient(105deg, rgba(6, 78, 59, 0.90) 0%, rgba(15, 157, 88, 0.72) 52%, rgba(31, 36, 43, 0.55) 100%);
+    }
+    .placeholder-pattern {
+      background-color: #ECFDF5;
+      background-image: radial-gradient(#0F9D58 0.75px, transparent 0.75px), radial-gradient(#F5A623 0.75px, #ECFDF5 0.75px);
+      background-size: 24px 24px;
+      background-position: 0 0, 12px 12px;
+    }
+  </style>
+</head>
+<body class="bg-white text-charcoal antialiased selection:bg-emeraldBrand-100 selection:text-emeraldBrand-900">
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-emeraldBrand-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 shrink-0">
+          <img
+            src="assets/logo-sunburst.jpg"
+            alt="乐曜文化 Logo"
+            class="h-11 w-11 sm:h-12 sm:w-12 rounded-lg object-cover border border-emeraldBrand-100"
+          />
+          <div class="leading-tight">
+            <div class="text-base sm:text-lg font-bold tracking-wide text-emeraldBrand-900">乐曜文化</div>
+            <div class="text-[10px] sm:text-xs font-semibold tracking-widest text-emeraldBrand-600 uppercase">LEYAO CULTURE · 深圳</div>
+          </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-gray-700">
+          <a href="#home" class="hover:text-emeraldBrand-600 transition-colors">首页</a>
+          <a href="#about" class="hover:text-emeraldBrand-600 transition-colors">关于乐曜</a>
+          <a href="#business" class="hover:text-emeraldBrand-600 transition-colors">核心业务</a>
+          <a href="#events" class="hover:text-emeraldBrand-600 transition-colors">精彩回顾</a>
+          <a href="#contact" class="px-4 py-2 rounded-full bg-emeraldBrand-600 text-white hover:bg-emeraldBrand-700 transition-colors shadow-sm">
+            合作联系
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" type="button" aria-label="打开导航菜单" class="md:hidden p-2 rounded-lg text-gray-700 hover:bg-emeraldBrand-50">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-emeraldBrand-100 bg-white px-4 py-3 space-y-2">
+      <a href="#home" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-emeraldBrand-50">首页</a>
+      <a href="#about" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-emeraldBrand-50">关于乐曜</a>
+      <a href="#business" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-emeraldBrand-50">核心业务</a>
+      <a href="#events" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-emeraldBrand-50">精彩回顾</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-semibold text-emeraldBrand-700 bg-emeraldBrand-50">合作联系</a>
+    </div>
+  </header>
+
+  <!-- 1. Home / Hero Section -->
+  <section id="home" class="relative overflow-hidden">
+    <div class="relative min-h-[540px] sm:min-h-[600px] flex items-center">
+      <img
+        src="assets/hero-stage.jpg"
+        alt="青少年音乐文化盛典舞台"
+        class="absolute inset-0 w-full h-full object-cover"
+      />
+      <div class="hero-overlay absolute inset-0"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 w-full">
+        <div class="max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur border border-white/25 text-amberBrand-400 text-xs sm:text-sm font-semibold mb-6">
+            <span class="w-2 h-2 rounded-full bg-amberBrand-500"></span>
+            立足深圳 · 辐射全国及港澳青少年音乐与文化舞台
+          </div>
+          <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight mb-5">
+            以乐筑梦 · 耀动青春
+          </h1>
+          <p class="text-base sm:text-lg text-emeraldBrand-50/95 leading-relaxed mb-8">
+            乐曜（深圳）文化有限公司专注青少年音乐赛事演出、大型文化与商业发展论坛、原创音乐制作及品牌线下整合营销，为全国（含香港、澳门）搭建高规格的艺术成长与产业交流舞台。
+          </p>
+          <div class="flex flex-wrap gap-3 sm:gap-4">
+            <a href="#events" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-amberBrand-500 hover:bg-amberBrand-600 text-charcoal font-bold text-sm sm:text-base shadow-lg transition-all">
+              探索往期精彩案例
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+            <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white/15 hover:bg-white/25 text-white border border-white/40 font-semibold text-sm sm:text-base backdrop-blur transition-all">
+              商务合作咨询
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Capability Trust Bar -->
+    <div class="bg-emeraldBrand-900 text-white border-t border-emeraldBrand-700/60">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <span class="text-xs uppercase tracking-widest text-amberBrand-400 font-semibold shrink-0">
+            全国及港澳演艺与制作实力
+          </span>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-8 text-sm font-medium text-emeraldBrand-50">
+            <div class="flex items-center gap-2">
+              <i data-lucide="mic-2" class="w-4 h-4 text-amberBrand-400 shrink-0"></i>
+              <span>大型音乐赛事评审与制作</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i data-lucide="music-2" class="w-4 h-4 text-amberBrand-400 shrink-0"></i>
+              <span>原创主题曲及配乐全案</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i data-lucide="award" class="w-4 h-4 text-amberBrand-400 shrink-0"></i>
+              <span>全国及港澳大型巡演工程</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i data-lucide="sparkles" class="w-4 h-4 text-amberBrand-400 shrink-0"></i>
+              <span>大型文化与商业发展论坛</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. About Us Section -->
+  <section id="about" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div class="lg:col-span-6">
+          <div class="text-xs font-bold tracking-widest uppercase text-emeraldBrand-600 mb-2">ABOUT LEYAO CULTURE</div>
+          <h2 class="text-2xl sm:text-4xl font-bold text-charcoal mb-5">
+            关于乐曜（深圳）文化有限公司
+          </h2>
+          <p class="text-gray-600 leading-relaxed mb-5">
+            立足深圳、辐射全国及香港、澳门，乐曜文化集结资深音乐总监、舞台制作人与活动策划团队，深耕内地多城及港澳大型演艺项目，将专业级音乐制作标准引入青少年美育与文化盛事。
+          </p>
+          <p class="text-gray-600 leading-relaxed mb-8">
+            从大型歌唱赛事评审制订、主题音乐词曲编监唱全案，到万人级剧院现场录音工程与品牌跨界线下嘉年华，我们为机构、校园及品牌提供从创意策划到舞台落地的全链路服务。
+          </p>
+
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-gray-100">
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-emeraldBrand-600">50+</div>
+              <div class="text-xs sm:text-sm text-gray-500 mt-1">大型演艺与活动项目</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-amberBrand-500">全中国</div>
+              <div class="text-xs sm:text-sm text-gray-500 mt-1">内地及港澳跨城联动执行</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-emeraldBrand-600">全链路</div>
+              <div class="text-xs sm:text-sm text-gray-500 mt-1">创作·制作·舞美·营销</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 grid sm:grid-cols-2 gap-4">
+          <div class="p-6 rounded-2xl bg-emeraldBrand-50 border border-emeraldBrand-100">
+            <div class="w-10 h-10 rounded-xl bg-emeraldBrand-600 text-white flex items-center justify-center mb-4">
+              <i data-lucide="sliders-horizontal" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-lg text-charcoal mb-2">专业音乐监制与录音工程</h3>
+            <p class="text-sm text-gray-600 leading-relaxed">
+              具备30+乐手大型现场多轨录音、跨城巡演后期制作及大型演唱会音乐总监实战经验。
+            </p>
+          </div>
+          <div class="p-6 rounded-2xl bg-amber-50/70 border border-amber-200/70">
+            <div class="w-10 h-10 rounded-xl bg-amberBrand-500 text-white flex items-center justify-center mb-4">
+              <i data-lucide="music" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-lg text-charcoal mb-2">聚焦青少年青春表达</h3>
+            <p class="text-sm text-gray-600 leading-relaxed">
+              精准洞察Z世代与青少年的审美语境，将传统美育、环保剧场与现代流行音乐巧妙融合。
+            </p>
+          </div>
+          <div class="sm:col-span-2 p-6 rounded-2xl bg-gray-50 border border-gray-200/80 flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-emeraldBrand-900 text-amberBrand-400 flex items-center justify-center shrink-0">
+              <i data-lucide="map-pin" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-lg text-charcoal mb-1">深圳总部与全国及港澳资源网络</h3>
+              <p class="text-sm text-gray-600 leading-relaxed">
+                拥有成熟高效的导演制作、原声乐队及线下运营团队，快速响应全国各省市及香港、澳门的落地需求。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Core Business Section -->
+  <section id="business" class="py-16 sm:py-24 bg-emeraldBrand-50/60 border-y border-emeraldBrand-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+        <div class="text-xs font-bold tracking-widest uppercase text-emeraldBrand-600 mb-2">CORE BUSINESS</div>
+        <h2 class="text-2xl sm:text-4xl font-bold text-charcoal mb-4">三大核心业务板块</h2>
+        <p class="text-gray-600 text-sm sm:text-base">
+          围绕青少年艺术成长与文化传播，构建“赛事演艺 + 文化活动 + 线下营销”三位一体的服务体系。
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 sm:gap-8">
+        <!-- Pillar 1 -->
+        <div class="bg-white rounded-2xl p-7 border border-emeraldBrand-100 shadow-sm hover:shadow-md transition-shadow flex flex-col">
+          <div class="w-12 h-12 rounded-2xl bg-emeraldBrand-100 text-emeraldBrand-700 flex items-center justify-center mb-5">
+            <i data-lucide="mic-2" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold text-charcoal mb-3">青少年音乐盛典与赛事</h3>
+          <p class="text-sm text-gray-600 leading-relaxed mb-5 flex-1">
+            策划执行区域及国际性青少年音乐展演、声乐器乐大赛及大型演唱会，涵盖赛制计分制定、专业评委邀约、原声乐队伴奏及现场音视频制作。
+          </p>
+          <ul class="space-y-2 text-xs text-gray-600 border-t border-gray-100 pt-4">
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emeraldBrand-600"></span>赛事计分规则与专业评审体系</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emeraldBrand-600"></span>音乐总监统筹与现场乐队制作</li>
+          </ul>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="bg-white rounded-2xl p-7 border border-emeraldBrand-100 shadow-sm hover:shadow-md transition-shadow flex flex-col">
+          <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amberBrand-600 flex items-center justify-center mb-5">
+            <i data-lucide="landmark" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold text-charcoal mb-3">大型文化活动与商业发展论坛</h3>
+          <p class="text-sm text-gray-600 leading-relaxed mb-5 flex-1">
+            策划并承办聚焦文化产业与商业发展的高规格大型论坛及行业峰会，同时承接大型嘉年华巡游、经典戏剧巡演音乐工程及环保音乐剧场。
+          </p>
+          <ul class="space-y-2 text-xs text-gray-600 border-t border-gray-100 pt-4">
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amberBrand-500"></span>文化产业及商业发展大型论坛与峰会统筹</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-amberBrand-500"></span>大会主题歌曲创作及多语种改编</li>
+          </ul>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="bg-white rounded-2xl p-7 border border-emeraldBrand-100 shadow-sm hover:shadow-md transition-shadow flex flex-col">
+          <div class="w-12 h-12 rounded-2xl bg-emeraldBrand-900 text-amberBrand-400 flex items-center justify-center mb-5">
+            <i data-lucide="megaphone" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold text-charcoal mb-3">品牌线下整合营销</h3>
+          <p class="text-sm text-gray-600 leading-relaxed mb-5 flex-1">
+            为企业年会、万人博览馆盛典及亲子科技品牌创作洗脑传唱的年度主题音乐（曲词编监唱全包），并结合线下舞台互动引爆现场氛围。
+          </p>
+          <ul class="space-y-2 text-xs text-gray-600 border-t border-gray-100 pt-4">
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emeraldBrand-600"></span>品牌定制主题曲与声音IP打造</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emeraldBrand-600"></span>大型盛典互动演艺与快闪执行</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Past Events & Real Photos Section -->
+  <section id="events" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <div class="text-xs font-bold tracking-widest uppercase text-emeraldBrand-600 mb-2">PAST EVENTS &amp; GALLERY</div>
+          <h2 class="text-2xl sm:text-4xl font-bold text-charcoal mb-2">往期精彩回顾 · 真实案例</h2>
+          <p class="text-sm text-gray-500">
+            精选团队过往执行的大型音乐赛事、文化演艺及品牌现场实拍。点击卡片可查看详情，或点击“更换照片”随时替换本地新图。
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div id="filterTabs" class="flex flex-wrap gap-2">
+          <button type="button" data-filter="all" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-emeraldBrand-600 text-white transition-colors">
+            全部案例
+          </button>
+          <button type="button" data-filter="music" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-gray-100 text-gray-700 hover:bg-emeraldBrand-50 transition-colors">
+            音乐赛事与演艺
+          </button>
+          <button type="button" data-filter="culture" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-gray-100 text-gray-700 hover:bg-emeraldBrand-50 transition-colors">
+            文化与慈善盛事
+          </button>
+          <button type="button" data-filter="marketing" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-gray-100 text-gray-700 hover:bg-emeraldBrand-50 transition-colors">
+            线下品牌与剧场
+          </button>
+        </div>
+      </div>
+
+      <!-- Case Grid -->
+      <div id="eventsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Contact Info Section (inquiry form removed) -->
+  <section id="contact" class="py-16 sm:py-24 bg-emeraldBrand-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl space-y-6">
+        <div>
+          <div class="text-xs font-bold tracking-widest uppercase text-amberBrand-400 mb-2">CONTACT &amp; COOPERATION</div>
+          <h2 class="text-2xl sm:text-4xl font-bold mb-4">开启下一次青春盛典</h2>
+          <p class="text-emeraldBrand-100 text-sm sm:text-base leading-relaxed">
+            无论是青少年音乐赛事承办、文化主题活动策划，还是品牌年度主题音乐与线下营销，欢迎通过以下方式与乐曜深圳团队取得联系。
+          </p>
+        </div>
+
+        <div class="space-y-3 text-sm text-emeraldBrand-50">
+          <div class="flex items-center gap-3">
+            <i data-lucide="building-2" class="w-5 h-5 text-amberBrand-400 shrink-0"></i>
+            <span>乐曜（深圳）文化有限公司</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <i data-lucide="globe" class="w-5 h-5 text-amberBrand-400 shrink-0"></i>
+            <span>www.leyaoculture.cn</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <i data-lucide="mail" class="w-5 h-5 text-amberBrand-400 shrink-0"></i>
+            <a href="mailto:contact@leyaoculture.cn" class="hover:text-amberBrand-400 transition-colors">contact@leyaoculture.cn</a>
+          </div>
+          <div class="flex items-center gap-3">
+            <i data-lucide="map-pin" class="w-5 h-5 text-amberBrand-400 shrink-0"></i>
+            <span>深圳市前海深港合作区南山街道自贸西街151号招商局前海经照中心一期A座801</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-charcoal text-gray-400 py-8 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>© 2026 乐曜（深圳）文化有限公司 leyaoculture.cn · All Rights Reserved.</div>
+      <div class="flex items-center gap-4">
+        <span>粤ICP备XXXXXXXX号（备案号占位）</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Detail Modal -->
+  <div id="caseModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-xl w-full overflow-hidden shadow-2xl">
+      <div id="modalImageWrap" class="h-56 sm:h-64 w-full placeholder-pattern flex items-center justify-center relative">
+        <img id="modalImg" src="" alt="" class="hidden w-full h-full object-cover" />
+        <div id="modalPlaceholder" class="text-center px-6">
+          <i data-lucide="image" class="w-10 h-10 text-emeraldBrand-600 mx-auto mb-2"></i>
+          <div class="text-sm font-bold text-emeraldBrand-900">活动实拍照片</div>
+        </div>
+        <button id="closeModalBtn" type="button" aria-label="关闭弹窗" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 text-charcoal flex items-center justify-center shadow hover:bg-white">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-6">
+        <div class="flex items-center gap-2 mb-2">
+          <span id="modalBadge" class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emeraldBrand-100 text-emeraldBrand-800"></span>
+          <span id="modalMeta" class="text-xs text-gray-500"></span>
+        </div>
+        <h3 id="modalTitle" class="text-xl font-bold text-charcoal mb-3"></h3>
+        <p id="modalDesc" class="text-sm text-gray-600 leading-relaxed mb-4"></p>
+        <div id="modalMedia" class="p-3 rounded-xl bg-amber-50 border border-amber-200/70 text-xs text-amber-900 font-medium"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const EVENTS_DATA = [
+      {
+        id: 'ev-1',
+        category: 'music',
+        categoryLabel: '音乐赛事与演艺',
+        title: '2025 全球华语音乐大赛（GCMA）',
+        meta: '制作人评审委员会评判',
+        media: '角色职责：制定比赛计分方法、甄选参赛者并担任决赛评判',
+        desc: '深度参与国际级华语音乐赛事评审工作，于赛前制定科学计分标准并甄选优秀音乐人，助力华语音乐新生代登上全球舞台。',
+        uploadedSrc: 'assets/ev_gcma.jpg'
+      },
+      {
+        id: 'ev-2',
+        category: 'culture',
+        categoryLabel: '文化与慈善盛事',
+        title: '花辘LOOK 慈善嘉年华 2025 & 2026 轮椅花车巡游',
+        meta: '全球大会歌曲创作音乐总监',
+        media: '项目亮点：原创朗朗上口大会主题曲，引流邻近地区踊跃参与',
+        desc: '围绕慈善机构核心理念创作大会主题音乐与旋律歌词，以极具感染力的音乐氛围带动大型轮椅花车巡游与社区互动。',
+        uploadedSrc: 'assets/ev_look.jpg'
+      },
+      {
+        id: 'ev-3',
+        category: 'marketing',
+        categoryLabel: '线下品牌与剧场',
+        title: 'Oh baby 全球主题年度音乐创作（机场博览馆）',
+        meta: '年度品牌主题音乐全案',
+        media: '项目亮点：包办曲、词、编、监及主唱，联动超200围盛典互动',
+        desc: '为品牌年度盛典量身打造洗脑易唱的主题旋律，覆盖词曲创作、编曲监制及现场主唱，在200余围宴席中引爆全场音乐互动效应。',
+        uploadedSrc: 'assets/ev_ohbaby.jpg'
+      },
+      {
+        id: 'ev-4',
+        category: 'culture',
+        categoryLabel: '文化与慈善盛事',
+        title: '《帝女花》65周年音乐监制（香港 & 澳门）',
+        meta: '现场录音制作及后期制作',
+        media: '工程规模：为现场30多位中乐乐手进行为期六周的现场录音工程',
+        desc: '统筹港澳巡演期间30余位中乐演奏家的现场多轨录音工程，并负责各主唱曲目的录音制作及高品质后期混音。',
+        uploadedSrc: 'assets/ev_floral.jpg'
+      },
+      {
+        id: 'ev-5',
+        category: 'marketing',
+        categoryLabel: '线下品牌与剧场',
+        title: 'Iron Bear 科学园环保音乐剧场',
+        meta: '音乐剧场制作总监',
+        media: '项目亮点：融合环保教育与青少年互动舞台演艺',
+        desc: '担任香港科学园《时空穿越之旅》环保音乐剧场制作总监，面向青少年与亲子家庭打造寓教于乐的沉浸式剧场体验。',
+        uploadedSrc: 'assets/ev_ironbear.jpg'
+      },
+      {
+        id: 'ev-6',
+        category: 'music',
+        categoryLabel: '音乐赛事与演艺',
+        title: 'Watoto 非洲儿童合唱团 · 亚洲中文版歌词创作',
+        meta: '国际公益巡演中文歌词定制',
+        media: '项目亮点：为国际慈善合唱团制作全球官方中文版本歌词',
+        desc: '提供高水准中文歌词本地化创作与音乐改编服务，帮助国际青少年儿童合唱团在亚洲巡演中与华语观众产生深度情感共鸣。',
+        uploadedSrc: 'assets/ev_watoto.jpg'
+      }
+    ];
+
+    let activeFilter = 'all';
+
+    function renderEvents() {
+      const grid = document.getElementById('eventsGrid');
+      const items = activeFilter === 'all'
+        ? EVENTS_DATA
+        : EVENTS_DATA.filter(item => item.category === activeFilter);
+
+      grid.innerHTML = items.map(ev => `
+        <article data-id="${ev.id}" class="event-card group bg-white rounded-2xl border border-gray-200/90 overflow-hidden shadow-sm hover:shadow-lg hover:border-emeraldBrand-300 transition-all flex flex-col cursor-pointer">
+          <div class="relative aspect-[4/3] placeholder-pattern overflow-hidden flex flex-col items-center justify-center p-4 text-center">
+            ${ev.uploadedSrc
+              ? `<img src="${ev.uploadedSrc}" alt="${ev.title}" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />`
+              : `<div class="w-12 h-12 rounded-2xl bg-white/90 text-emeraldBrand-600 flex items-center justify-center shadow-sm mb-2.5">
+                   <i data-lucide="image-plus" class="w-6 h-6"></i>
+                 </div>
+                 <div class="text-xs font-bold text-emeraldBrand-900 bg-white/85 px-3 py-1 rounded-full">往期活动照片占位区</div>`
+            }
+            <label class="upload-trigger absolute bottom-3 right-3 z-10 px-3 py-1.5 rounded-full bg-white/95 hover:bg-amberBrand-500 hover:text-charcoal text-emeraldBrand-800 text-[11px] font-bold shadow cursor-pointer flex items-center gap-1.5 transition-colors">
+              <i data-lucide="upload" class="w-3.5 h-3.5"></i>
+              <span>${ev.uploadedSrc ? '更换照片' : '上传照片预览'}</span>
+              <input type="file" accept="image/*" data-upload-id="${ev.id}" class="hidden" />
+            </label>
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-emeraldBrand-50 text-emeraldBrand-700 border border-emeraldBrand-200">${ev.categoryLabel}</span>
+              <span class="text-[11px] text-gray-400 truncate max-w-[150px]">${ev.meta}</span>
+            </div>
+            <h3 class="font-bold text-base text-charcoal group-hover:text-emeraldBrand-700 transition-colors mb-2">${ev.title}</h3>
+            <p class="text-xs text-gray-600 leading-relaxed line-clamp-2 flex-1">${ev.desc}</p>
+            <div class="mt-4 pt-3 border-t border-gray-100 text-[11px] font-medium text-amberBrand-600 flex items-center gap-1.5">
+              <i data-lucide="sparkles" class="w-3.5 h-3.5 shrink-0"></i>
+              <span class="truncate">${ev.media}</span>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    }
+
+    // Event delegation for filter tabs
+    document.getElementById('filterTabs').addEventListener('click', (e) => {
+      const btn = e.target.closest('.filter-btn');
+      if (!btn) return;
+      activeFilter = btn.dataset.filter;
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        const isActive = b.dataset.filter === activeFilter;
+        b.className = isActive
+          ? 'filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-emeraldBrand-600 text-white transition-colors'
+          : 'filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-gray-100 text-gray-700 hover:bg-emeraldBrand-50 transition-colors';
+      });
+      renderEvents();
+    });
+
+    // Event delegation for photo upload preview & modal open
+    const eventsGrid = document.getElementById('eventsGrid');
+    eventsGrid.addEventListener('change', (e) => {
+      const input = e.target.closest('input[type="file"]');
+      if (!input || !input.files || !input.files[0]) return;
+      const evId = input.dataset.uploadId;
+      const reader = new FileReader();
+      reader.onload = (evt) => {
+        const target = EVENTS_DATA.find(item => item.id === evId);
+        if (target) {
+          target.uploadedSrc = evt.target.result;
+          renderEvents();
+        }
+      };
+      reader.readAsDataURL(input.files[0]);
+    });
+
+    eventsGrid.addEventListener('click', (e) => {
+      if (e.target.closest('.upload-trigger')) return;
+      const card = e.target.closest('.event-card');
+      if (!card) return;
+      const ev = EVENTS_DATA.find(item => item.id === card.dataset.id);
+      if (!ev) return;
+
+      document.getElementById('modalBadge').textContent = ev.categoryLabel;
+      document.getElementById('modalMeta').textContent = ev.meta;
+      document.getElementById('modalTitle').textContent = ev.title;
+      document.getElementById('modalDesc').textContent = ev.desc;
+      document.getElementById('modalMedia').textContent = ev.media;
+
+      const modalImg = document.getElementById('modalImg');
+      const modalPlaceholder = document.getElementById('modalPlaceholder');
+      if (ev.uploadedSrc) {
+        modalImg.src = ev.uploadedSrc;
+        modalImg.classList.remove('hidden');
+        modalPlaceholder.classList.add('hidden');
+      } else {
+        modalImg.classList.add('hidden');
+        modalPlaceholder.classList.remove('hidden');
+      }
+      document.getElementById('caseModal').classList.remove('hidden');
+    });
+
+    document.getElementById('closeModalBtn').addEventListener('click', () => {
+      document.getElementById('caseModal').classList.add('hidden');
+    });
+    document.getElementById('caseModal').addEventListener('click', (e) => {
+      if (e.target.id === 'caseModal') {
+        document.getElementById('caseModal').classList.add('hidden');
+      }
+    });
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Initial render
+    renderEvents();
+  </script>
+</body>
+</html>
