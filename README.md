@@ -1,8 +1,8 @@
 # 乐曜（深圳）文化有限公司官方网站
 
-- 域名：leyaoculture.com
+- 域名：leyaoculture.cn
 - 办公地址：深圳市前海深港合作区南山街道自贸西街151号招商局前海经照中心一期A座801
-- 商务邮箱：contact@leyaoculture.com
+- 商务邮箱：contact@leyaoculture.cn
 
 ## 目录结构
 
